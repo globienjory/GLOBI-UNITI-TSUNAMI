@@ -1,19 +1,24 @@
-# GLOBI TEAM — Unity project
+# GLOBI TEAM — ПОБЕГ ОТ ЦУНАМИ (Unity)
 
-Исходный проект Unity 2022.3 LTS для Android.
+Unity 2022.3 LTS project porting the browser game into a native 3D runner prototype.
 
-## Состояние
+## Implemented
+- Three-lane 3D runner scene.
+- Keyboard, touch swipe and on-screen controls.
+- Lane switching, jump and slide.
+- Procedurally spawned obstacles and coins.
+- Score, speed, game-over and restart.
+- Approaching tsunami chase.
+- Local best-score and total-coin persistence using PlayerPrefs.
 
-Это стартовый прототип endless runner: три полосы, прыжок, подкат, препятствия, монеты, счёт и перезапуск. Полный перенос исходной HTML-игры ещё не завершён. APK не приложен: сборка требует Unity Editor с Android Build Support.
+## Not yet ported
+The full HTML game features are not all implemented yet: shop, full character/skin collection, quests, achievements, GLOBI PASS, daily rewards, promo codes, friends/chat, clans and extra modes (chase, boss, etc.). This repository is a playable prototype, not a feature-complete recreation.
 
-## Открытие
+## Open in Unity
+Use Unity 2022.3 LTS. Install Android Build Support with Android SDK & NDK Tools and OpenJDK. Add this repository folder in Unity Hub and open the project.
 
-1. Установить Unity Hub и Unity 2022.3 LTS.
-2. Добавить Android Build Support, Android SDK & NDK Tools и OpenJDK.
-3. Клонировать репозиторий и открыть папку проекта в Unity Hub.
-4. Открыть сцену `Assets/Scenes/Main.unity`.
-5. Проверить игру в Editor, затем выбрать Android в Build Settings и собрать APK.
+## Build Android APK
+In Unity: File → Build Settings → Android → Switch Platform → Build. Test the resulting APK on a physical Android device before release.
 
-## Важно
-
-Онлайн-функции (друзья, чат, кланы и серверные данные) требуют отдельного backend и не реализованы в прототипе.
+## Build status
+No APK is included yet. Unity Editor and Android Build Support were not available in the authoring environment, so the project has not been compiled or device-tested.
