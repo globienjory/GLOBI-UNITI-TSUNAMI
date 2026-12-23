@@ -3,7 +3,7 @@ const LANE_WIDTH := 2.4
 const PLAYER_Z := 3.0
 const SPAWN_Z := 38.0
 const SAVE_PATH := "user://globi_save.cfg"
-var player: Node3D
+var player: MeshInstance3D
 var camera: Camera3D
 var tsunami: MeshInstance3D
 var hud: Label
@@ -94,7 +94,7 @@ func _build_world() -> void:
     player.mesh.height = 1.8
     camera = Camera3D.new()
     camera.position = Vector3(0, 6, -8)
-    camera.rotation_degrees = Vector3(-22, 0, 0)
+    camera.rotation_degrees = Vector3(-22, 180, 0)
     camera.fov = 65
     add_child(camera)
     camera.current = true
