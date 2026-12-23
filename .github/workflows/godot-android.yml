@@ -26,12 +26,13 @@ jobs:
           export_debug: true
           archive_output: false
           export_presets: Android
+          install_android_build_template: true
       - name: Verify APK
-        run: test -s build/GLOBI_TEAM.apk
+        run: test -s builds/Android/GLOBI_TEAM.apk
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: GLOBI-TEAM-Godot-Android-APK
-          path: build/GLOBI_TEAM.apk
+          path: builds/Android/GLOBI_TEAM.apk
           if-no-files-found: error
           retention-days: 30
