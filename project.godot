@@ -1,0 +1,18 @@
+; GLOBI TEAM — ПОБЕГ ОТ ЦУНАМИ (Godot 4)
+config_version=5
+[application]
+config/name="GLOBI TEAM — ПОБЕГ ОТ ЦУНАМИ"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+config/description="Трёхполосный 3D раннер: уклоняйся от препятствий и убегай от цунами."
+[display]
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/size/window_width_override=540
+window/size/window_height_override=960
+window/stretch/mode="canvas_items"
+window/handheld/orientation=1
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.015, 0.045, 0.09, 1)
